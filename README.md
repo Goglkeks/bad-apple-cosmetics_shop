@@ -37,7 +37,7 @@ bash
 
 npm run build
 npm run preview
-
+```
 Структура проекта
 text
 
