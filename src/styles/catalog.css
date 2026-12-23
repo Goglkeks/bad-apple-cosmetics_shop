@@ -1,0 +1,143 @@
+/* Каталог (отдельная страница) */
+
+.catalog-page {
+  padding: 32px 0 80px;
+}
+
+.catalog-page__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.catalog-page__title {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+.catalog-page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.catalog-page__filter {
+  padding: 8px 18px;
+  border: none;
+  background: var(--color-surface-2);
+  font-size: 13px;
+  color: var(--color-muted);
+  transition: background 0.2s, color 0.2s;
+}
+
+.catalog-page__filter:hover {
+  color: var(--color-text);
+  background: #222;
+}
+
+.catalog-page__filter.is-active {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.catalog-page__count {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-bottom: 20px;
+}
+
+.catalog-page__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.catalog-empty {
+  text-align: center;
+  padding: 60px 0;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+/* Страница поиска */
+
+.search-page {
+  padding: 32px 0 80px;
+}
+
+.search-page__title {
+  font-size: 36px;
+  font-weight: 300;
+  margin-bottom: 24px;
+}
+
+.search-page__form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search-page__input {
+  flex: 1;
+  height: 52px;
+  padding: 0 24px;
+  background: var(--color-surface);
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: 15px;
+  outline: none;
+}
+
+.search-page__input:focus {
+  border-bottom-color: var(--color-text);
+}
+
+.search-page__submit {
+  width: 52px;
+  height: 52px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.search-page__submit:hover {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.search-page__count {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-bottom: 24px;
+}
+
+.search-page__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1100px) {
+  .catalog-page__grid,
+  .search-page__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 800px) {
+  .catalog-page__grid,
+  .search-page__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .catalog-page__grid,
+  .search-page__grid { grid-template-columns: 1fr; }
+}
